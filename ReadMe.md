@@ -4,6 +4,8 @@
 
 Latest release: **v2.10.3.15-nnr1** — based on mi0bot's Thetis HL2 **v2.10.3.15** (final release, 4 September 2026).
 
+> **Have an ANAN / Apache Labs radio?** Use **[Thetis ANAN NNR](https://github.com/K2COP/Thetis-ANAN-NNR)** instead. It has the same NNR, built on Richie's official Thetis, which fully supports the ANAN radios.
+
 ➡️ **[Download from the Releases page](../../releases/latest)**
 
 - **Installer (recommended):** `Thetis-NNR-HL2-v2.10.3.15-x64.msi`
@@ -123,7 +125,7 @@ Start with **Premium**. If the audio crackles or the CPU is struggling, switch t
 - **One noise reduction at a time:** NNR replaces NR1–NR4, the same way they replace each other.
 - **In SSB, CW and digital modes,** NNR takes over the front of the receive chain (Warren's design in WDSP 2.11). While it's on, the **RX EQ** and **SNB** are bypassed. They come back as soon as you turn NNR off. In AM and FM, NNR runs after the demodulator instead.
 - **TCI clients** don't know about NNR yet. Some apps may show it as a plain NR on/off, or not at all.
-- **ANAN radios:** the ANAN code from Reid's build is unchanged and the Thetis-NNR shortcut is there for it, but NNR has only been tested on air with a **Hermes Lite 2**.
+- **ANAN radios:** the ANAN code from Reid's build is unchanged and the Thetis-NNR shortcut is there for it, but NNR has only been tested on air with a **Hermes Lite 2**. For an ANAN, use **[Thetis ANAN NNR](https://github.com/K2COP/Thetis-ANAN-NNR)** instead.
 - **Support:** please **don't** contact Reid or Richie about NNR in this build. They didn't make it. Open an [issue here](../../issues) instead.
 
 ## Building from source
