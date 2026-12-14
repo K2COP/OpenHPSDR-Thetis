@@ -2,14 +2,14 @@
 
 **mi0bot's Thetis for the Hermes Lite 2, with WDSP Neural Noise Reduction (NNR) added.**
 
-Latest release: **v2.10.3.15-nnr1** — based on mi0bot's Thetis HL2 **v2.10.3.15** (final release, 4 September 2026).
+Latest release: **v2.10.3.15-nnr2** — based on mi0bot's Thetis HL2 **v2.10.3.15** (final release, 4 September 2026).
 
 > **Have an ANAN / Apache Labs radio?** Use **[Thetis ANAN NNR](https://github.com/K2COP/Thetis-ANAN-NNR)** instead. It has the same NNR, built on Richie's official Thetis, which fully supports the ANAN radios.
 
 ➡️ **[Download from the Releases page](../../releases/latest)**
 
-- **Installer (recommended):** `Thetis-NNR-HL2-v2.10.3.15-x64.msi`
-- **Portable zip (try it without installing):** `Thetis-NNR-HL2-v2.10.3.15-x64.zip`. See [Try it without installing](#try-it-without-installing-portable-zip).
+- **Installer (recommended):** `Thetis-NNR-HL2-v2.10.3.15-nnr2-x64.msi`
+- **Portable zip (try it without installing):** `Thetis-NNR-HL2-v2.10.3.15-nnr2-x64.zip`. See [Try it without installing](#try-it-without-installing-portable-zip).
 
 ---
 
@@ -54,9 +54,10 @@ Backups live in `%APPDATA%\OpenHPSDR\Thetis-x64\DB\` and can be restored from th
 
 ## Installing
 
-1. Download `Thetis-NNR-HL2-v2.10.3.15-x64.msi` from the [Releases page](../../releases/latest).
+1. Download `Thetis-NNR-HL2-v2.10.3.15-nnr2-x64.msi` from the [Releases page](../../releases/latest).
 2. Double-click it. Windows SmartScreen will warn you because the installer isn't code-signed: click **More info → Run anyway**.
 3. Follow the installer. It needs Windows 10/11 64-bit with .NET Framework 4.8, which Windows already includes. The Visual C++ runtime is **included** in the installer, so there's nothing else to install.
+4. **Upgrading from an earlier Thetis HL2 NNR?** Uninstall it first (Settings → Apps). The new one has the same version number, so the installer can't replace it by itself. Your settings database is kept.
 
 **It installs alongside your other Thetis installs, and won't replace them.** It goes into `C:\Program Files\OpenHPSDR\Thetis-HL2-NNR`, separate from Reid's Thetis-HL2 and the official Thetis. You can keep all of them and switch between them.
 
@@ -73,7 +74,7 @@ To uninstall, go to **Settings → Apps → Thetis HL2 NNR**. Your databases are
 
 ## Try it without installing (portable zip)
 
-If you'd rather not run an installer, download `Thetis-NNR-HL2-v2.10.3.15-x64.zip` instead. It's the same program as the MSI, just not installed. Full steps are in `README-FIRST.txt` inside the zip. In short:
+If you'd rather not run an installer, download `Thetis-NNR-HL2-v2.10.3.15-nnr2-x64.zip` instead. It's the same program as the MSI, just not installed. Full steps are in `README-FIRST.txt` inside the zip. In short:
 
 1. **Back up your database** in your current Thetis (see above).
 2. **Unblock the zip before extracting it:** right-click the zip → **Properties** → tick **Unblock** (if shown) → OK. Otherwise Windows may block the DLLs.
@@ -81,7 +82,7 @@ If you'd rather not run an installer, download `Thetis-NNR-HL2-v2.10.3.15-x64.zi
 4. **Install the Microsoft VC++ x64 runtime** from [aka.ms/vs/17/release/vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe), unless mi0bot's or the official Thetis installer has been run on this PC before. Without it, Thetis stops at startup with a `channelmaster.dll` error.
 5. **Make a shortcut:** right-click `Thetis.exe` → **Send to → Desktop (create shortcut)**. In the shortcut's **Properties → Target**, add ` -dbid:NNR` after the closing quote:
    ```
-   "C:\Thetis-NNR-HL2\Thetis-NNR-HL2-v2.10.3.15\Thetis.exe" -dbid:NNR
+   "C:\Thetis-NNR-HL2\Thetis-NNR-HL2-v2.10.3.15-nnr2\Thetis.exe" -dbid:NNR
    ```
    This is the same database the installer's **Thetis-NNR-HL2** shortcut uses, so your settings carry over if you install the MSI later. For an ANAN radio, use `-dbid:NNR-ANAN`.
 6. **Allow the Windows Firewall prompt** on first run (at least Private networks). Thetis needs it to find the HL2. The installer adds these rules itself; the zip can't.
